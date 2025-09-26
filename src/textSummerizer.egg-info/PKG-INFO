@@ -1,0 +1,19 @@
+Metadata-Version: 2.4
+Name: textSummerizer
+Version: 0.0.0
+Summary: A python package for NLP application for text summarization
+Home-page: https://github.com/meet-patel-6/text-summarizer
+Author: meet-patel-6
+Author-email: thummarmeet15@gmail.com
+Project-URL: Bug Tracker, https://github.com/meet-patel-6/text-summarizer/issues
+License-File: LICENSE
+Dynamic: author
+Dynamic: author-email
+Dynamic: description
+Dynamic: home-page
+Dynamic: license-file
+Dynamic: project-url
+Dynamic: summary
+
+# text-summarizer
+NLP solution to summarize the text.
